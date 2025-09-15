@@ -22,6 +22,5 @@ A company wants to track sales performance across regions.
 - Product B underperformed compared to Product A.  
 - Suggested focusing on Region C for growth.  
 
-## Dashboard Preview  
-![Dashboard Screenshot](dashboard.png)  
+
 
